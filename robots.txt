@@ -1,0 +1,5 @@
+# Root robots.txt for samarasdelta.github.io (also covers project sites under it).
+User-agent: *
+Allow: /
+
+Sitemap: https://samarasdelta.github.io/dentalcare/sitemap-index.xml
